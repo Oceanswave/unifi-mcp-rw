@@ -6,7 +6,7 @@
   "private": true,
   "main": "http-server-rw.cjs",
   "engines": {
-    "node": ">=22.23.4"
+    "node": ">=22.24.0"
   },
   "files": [
     "http-server-rw.cjs",
