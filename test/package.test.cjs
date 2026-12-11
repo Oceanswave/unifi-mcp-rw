@@ -20,7 +20,7 @@ test('version is the same in package.json, package-lock.json and the top CHANGEL
 
 test('runtime dependencies are exactly the ones the code requires; no dev dependencies', () => {
   assert.equal(pkg.private, true);
-  assert.equal(pkg.engines.node, '>=22.23.4');
+  assert.equal(pkg.engines.node, '>=22.24.0');
   assert.equal(pkg.devDependencies, undefined);
   const sources = ['http-server-rw.cjs', ...fs.readdirSync(path.join(ROOT, 'lib')).map((f) => `lib/${f}`), ...fs.readdirSync(path.join(ROOT, 'scripts')).map((f) => `scripts/${f}`)];
   const required = new Set();
